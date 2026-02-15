@@ -1,16 +1,25 @@
-## Hi there 👋
 
-<!--
-**heykhem/heykhem** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Hi there! <img src="https://emojis.slackmojis.com/emojis/images/1536351075/4594/blob-wave.gif" alt="Hi Emoji" width="25"/>
 
-Here are some ideas to get you started:
+I’m [**Khem Raj**](https://khemraj.live) - a frontend-focused developer who enjoys building clean, modern interfaces with smooth motion and thoughtful UX.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I like keeping things simple on the surface but well-structured underneath.
+
+---
+
+#### These days I’m focused on
+
+* React, JavaScript, Tailwind CSS
+
+---
+
+#### Some stuff I built
+
+* [Nota](https://github.com/heykhem/note-taking-app) - A Google Keep-style note app with dynamic UI and clean state handling.
+* [Random Password Generator](https://github.com/heykhem/random-password-generator) - Generate strong passwords with custom controls and modern UI.
+* [Calendy](https://github.com/heykhem/calendy) - A Nepali calendar web app.
+* Vidol - A YouTube downloader with quality selection, progress handling, and full-stack integration.
+
+---
+
+> "Simple on the outside. Structured on the inside."
